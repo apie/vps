@@ -37,7 +37,8 @@
             - { year: 2022 , cron_minute: 1}
             - { year: 2023 , cron_minute: 2}
             - { year: 2024 , cron_minute: 3}
-            - { year: 2025 , cron_month: 12, cron_minute: 4, cron_hour: "*"}
+            - { year: 2025 , cron_minute: 4}
+            - { year: 2026 , cron_month: 12, cron_minute: 4, cron_hour: "*"}
         - name: Setup cronjob 2
           vars:
             leaderboard_id: 380357
@@ -59,7 +60,8 @@
             - { year: 2022 , cron_minute: 17}
             - { year: 2023 , cron_minute: 18}
             - { year: 2024 , cron_minute: 19}
-            - { year: 2025 , cron_month: 12, cron_minute: "*/5", cron_hour: "*"}
+            - { year: 2025 , cron_minute: 20}
+            - { year: 2026 , cron_month: 12, cron_minute: "*/5", cron_hour: "*"}
         - name: Setup cronjob 3
           vars:
             leaderboard_id: 380677
